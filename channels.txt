@@ -1,0 +1,14 @@
+# === لینک‌های Raw و مستقیم گیت‌هاب ===
+https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt
+https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub1.txt
+https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub2.txt
+https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/all_configs.txt
+
+# === کانال‌های تلگرام خودت ===
+@apkclub
+@Farda_Ai
+@V2rayEnglish
+@V2rayBaaz
+@FreakConfig
+@Myporoxy
+@iRoProxy
